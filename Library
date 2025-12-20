@@ -2828,7 +2828,7 @@ do
     Library.KeybindContainer = KeybindContainer;
     Library:MakeDraggable(KeybindOuter);
 end;
-
+print('.**********' , Library.KeybindFrame.Visible, '**********.');
 function Library:SetWatermarkVisibility(Bool)
     Library.Watermark.Visible = Bool;
 end;
